@@ -45,3 +45,11 @@ This sanitized copy preserves the UI structure and representative automation cod
 2. Run `playwright install`.
 3. Update `data/data.ini` with your local demo values if needed.
 4. Start the desktop client via `python 抖店管家.py`.
+
+## Screenshots
+
+![login](assets/screenshots/login.png)
+![dashboard](assets/screenshots/dashboard.png)
+![addtemplate](assets/screenshots/addtemplate.png)
+![upload](assets/screenshots/upload.png)
+![cleantask](assets/screenshots/cleantask.png)
