@@ -1,0 +1,1 @@
+pyinstaller -F -w -i icon/logo.ico 抖店管家.py

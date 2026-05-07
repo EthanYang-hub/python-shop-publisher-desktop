@@ -1,0 +1,10 @@
+__pycache__/
+cache/
+dist/
+temp/
+*.pyc
+*.pyo
+*.log
+*.spec
+*.xml
+data/data.ini
